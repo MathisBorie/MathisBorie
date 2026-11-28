@@ -1,7 +1,6 @@
 ## Mathis Borie
 
-Élève ingénieur à l'École des Ponts ParisTech, en échange à Polytechnique Montréal.
-J'apprends aux machines à prévoir les rivières : données hydrologiques, météo, réseaux de neurones.
+Élève ingénieur à l'École des Ponts et Chaussées
 
 ### Castalia Flow
 
