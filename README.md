@@ -29,7 +29,7 @@ Projet de 1re année aux Ponts, à quatre : [`reduction-hyperreduction-darcy`](h
 
 ### 3. Le niveau de la Romanche par vision
 
-Projet personnel pour fournir à la communauté des sports d’eau vive l’information sur les niveaux de la Romanche
+Projet personnel pour fournir à la communauté des sports d’eau vive la hauteur d'eau de la Romanche en temps réel.
 
 **Mesurer en direct le niveau d'eau de la Romanche à partir des photos d'une caméra.**
 Les modèles sont publiés dans [`vision_romanche_level`](https://github.com/MathisBorie/vision_romanche_level) et utilisés sur le site de Simon Duchene : [romanche.simon-duchene.workers.dev](https://romanche.simon-duchene.workers.dev).
