@@ -18,7 +18,7 @@ Nouvelle prévision 4 fois par jour, sur [castaliaflow.com](https://castaliaflow
 
 <a href="https://castaliaflow.com"><img src="animations/castalia.webp" alt="Castalia Flow : la carte des débits prévus, une prévision avec ses 300 scénarios et ses intervalles, les notes de qualité" width="640"></a>
 
-### 2. Réduction de modèle pour l'écoulement de Darcy
+### 2. Réduction/huper-réduciton de modèle pour l'écoulement de Darcy
 
 Projet de recherche
 
@@ -31,7 +31,7 @@ Projet de 1re année aux Ponts, à quatre : [`reduction-hyperreduction-darcy`](h
 
 Projet personnel pour fournir à la communauté des sports d’eau vive l’information sur les niveaux de la Romanche
 
-**Mesurer en direct le niveau d'eau de la Romanche à partir des photos d'une caméra : 3 modèles (DINOv2, SAM), environ 5 cm d'erreur médiane.**
+**Mesurer en direct le niveau d'eau de la Romanche à partir des photos d'une caméra.**
 Les modèles sont publiés dans [`vision_romanche_level`](https://github.com/MathisBorie/vision_romanche_level) et utilisés sur le site de Simon : [romanche.simon-duchene.workers.dev](https://romanche.simon-duchene.workers.dev).
 
 <a href="https://github.com/MathisBorie/vision_romanche_level"><img src="animations/romanche.webp" alt="Cinq photos de la Romanche (eau haute ou basse, jour ou nuit) : DINOv2 découpe chaque photo en petits carrés, sépare l'eau de la berge et trace le niveau" width="640"></a>
