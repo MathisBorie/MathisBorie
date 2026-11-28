@@ -20,9 +20,6 @@ Nouvelle prévision 4 fois par jour, sur [castaliaflow.com](https://castaliaflow
 | [`AlphaZero_Gardner_MCTS_parameters`](https://github.com/MathisBorie/AlphaZero_Gardner_MCTS_parameters) | AlphaZero sur les échecs miniatures 5×5 de Gardner (à venir) |
 | [River Lab](https://mathisborie.github.io/river_level/) | Mon premier projet de prévision (été 2026) : entraîner soi-même son modèle dans le navigateur |
 
-### Outils
-
-Python · PyTorch · JAX · Keras · scikit-learn · pandas · FastAPI · Kaggle (GPU)
 
 ### Contact
 
