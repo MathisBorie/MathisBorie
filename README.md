@@ -13,10 +13,10 @@ Nouvelle prévision 4 fois par jour, sur [castaliaflow.com](https://castaliaflow
 
 ### Autres projets
 
-| Projet | En bref |
+| Projet | Résumé |
 |---|---|
-| [`reduction-hyperreduction-darcy`](https://github.com/MathisBorie/reduction-hyperreduction-darcy) | Model reduction and hyper-reduction for the Darcy problem : un modèle réduit (POD + EIM) 80 fois plus rapide que les éléments finis, pour 3 % d'erreur (projet de 1re année aux Ponts, à quatre) |
-| [`vision_romanche_level`](https://github.com/MathisBorie/vision_romanche_level) | Lire le niveau de la Romanche (Isère) sur les photos d'une caméra fixe, mis à jour toutes les 15 minutes |
+| [`reduction-hyperreduction-darcy`](https://github.com/MathisBorie/reduction-hyperreduction-darcy) | Model reduction and hyper-reduction for the Darcy problem : un modèle réduit (POD + EIM) 80 fois plus rapide que les éléments finis pour une erreur du même ordre de grandeur (projet de 1re année aux Ponts, à quatre) |
+| [`vision_romanche_level`](https://github.com/MathisBorie/vision_romanche_level) | Lire le niveau de la Romanche sur les photos d'une caméra fixe, mis à jour toutes les 15 minutes |
 | [`AlphaZero_Gardner_MCTS_parameters`](https://github.com/MathisBorie/AlphaZero_Gardner_MCTS_parameters) | AlphaZero sur les échecs miniatures 5×5 de Gardner : ce que change le nombre de simulations (cours de Reinforcement Learning, Polytechnique Montréal) |
 | [River Lab](https://mathisborie.github.io/river_level/) | Mon premier projet de prévision (été 2026) : entraîner soi-même son modèle sur La Bonne, dans le navigateur |
 
