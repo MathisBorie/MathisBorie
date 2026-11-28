@@ -3,7 +3,7 @@
 Élève ingénieur à l'École des Ponts et Chaussées dans le parcours de mathématiques et d'informatique, vision apprentissage.
 
 ## Mes projets principaux
-Je pratique le kayak de rivière, et m'intéresse donc beaucoup aux débits des rivières.
+(Je pratique le kayak de rivière, et m'intéresse donc beaucoup aux débits des rivières)
 
 ### 1. Castalia Flow
 
