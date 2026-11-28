@@ -32,7 +32,7 @@ Projet de 1re année aux Ponts, à quatre : [`reduction-hyperreduction-darcy`](h
 Projet personnel pour fournir à la communauté des sports d’eau vive l’information sur les niveaux de la Romanche
 
 **Mesurer en direct le niveau d'eau de la Romanche à partir des photos d'une caméra.**
-Les modèles sont publiés dans [`vision_romanche_level`](https://github.com/MathisBorie/vision_romanche_level) et utilisés sur le site de Simon : [romanche.simon-duchene.workers.dev](https://romanche.simon-duchene.workers.dev).
+Les modèles sont publiés dans [`vision_romanche_level`](https://github.com/MathisBorie/vision_romanche_level) et utilisés sur le site de Simon Duchene : [romanche.simon-duchene.workers.dev](https://romanche.simon-duchene.workers.dev).
 
 <a href="https://github.com/MathisBorie/vision_romanche_level"><img src="animations/romanche.webp" alt="Cinq photos de la Romanche (eau haute ou basse, jour ou nuit) : DINOv2 découpe chaque photo en petits carrés, sépare l'eau de la berge et trace le niveau" width="640"></a>
 
