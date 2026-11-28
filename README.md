@@ -45,4 +45,4 @@ Les modèles sont publiés dans [`vision_romanche_level`](https://github.com/Mat
 
 ## Contact
 
-[castaliaflow.com](https://castaliaflow.com) · [mathis.borie@castaliaflow.com](mailto:mathis.borie@castaliaflow.com)
+[mathis.borie@castaliaflow.com](mailto:mathis.borie@castaliaflow.com)
