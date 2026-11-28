@@ -1,6 +1,6 @@
 ## Mathis Borie
 
-Élève ingénieur à l'École des Ponts et Chaussées
+Élève ingénieur à l'École des Ponts et Chaussées dans le parcours de mathématiques et d'informatique, vision apprentissage.
 
 ### Castalia Flow
 
