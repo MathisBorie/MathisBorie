@@ -3,8 +3,11 @@
 Élève ingénieur à l'École des Ponts et Chaussées dans le parcours de mathématiques et d'informatique, vision apprentissage.
 
 ## Mes projets principaux
+Je pratique le kayak de rivière, et m'intéresse donc beaucoup aux débits des rivières.
 
 ### 1. Castalia Flow
+
+Projet semi-professionnel (API pour usage professionnel disponible)
 
 <a href="https://castaliaflow.com"><img src="animations/logo_castalia.png" alt="Castalia Flow" height="40" align="left"></a>
 
@@ -17,12 +20,16 @@ Nouvelle prévision 4 fois par jour, sur [castaliaflow.com](https://castaliaflow
 
 ### 2. Réduction de modèle pour l'écoulement de Darcy
 
+Projet de recherche
+
 **Un modèle hyper-réduit (POD + EIM) 80 fois plus rapide que les éléments finis, pour une erreur du même ordre de grandeur.**
 Projet de 1re année aux Ponts, à quatre : [`reduction-hyperreduction-darcy`](https://github.com/MathisBorie/reduction-hyperreduction-darcy).
 
 <a href="https://github.com/MathisBorie/reduction-hyperreduction-darcy"><img src="animations/darcy.webp" alt="En haut, la conductivité et la pression du calcul complet (1,73 s) ; en bas, la conductivité reconstruite par l'EIM avec de plus en plus de modes et la pression du modèle hyper-réduit (environ 0,02 s)" width="640"></a>
 
 ### 3. Le niveau de la Romanche par vision
+
+Projet personnel pour fournir à la communauté des sports d’eau vive l’information sur les niveaux de la Romanche
 
 **Mesurer en direct le niveau d'eau de la Romanche à partir des photos d'une caméra : 3 modèles (DINOv2, SAM), environ 5 cm d'erreur médiane.**
 Les modèles sont publiés dans [`vision_romanche_level`](https://github.com/MathisBorie/vision_romanche_level) et utilisés sur le site de Simon : [romanche.simon-duchene.workers.dev](https://romanche.simon-duchene.workers.dev).
