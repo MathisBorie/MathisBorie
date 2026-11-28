@@ -6,7 +6,7 @@
 
 <a href="https://castaliaflow.com"><img src="https://castaliaflow.com/assets/logo.svg" alt="Castalia Flow" height="40" align="left"></a>
 
-**Le débit de 1 500 rivières françaises, prévu 5 jours à l'avance, avec sa marge d'erreur.**
+**Le débit de 1 500 rivières françaises, prévision sur 5 jours, 300 scénarios par station hydraulique.**
 Nouvelle prévision 4 fois par jour, sur [castaliaflow.com](https://castaliaflow.com). Présentation et résultats : [`castalia-flow`](https://github.com/MathisBorie/castalia-flow).
 
 <br clear="left">
